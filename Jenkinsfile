@@ -9,7 +9,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git branch: 'master', url: 'https://github.com/RakeshKR0710/MyMavenApp001.git'
+                git branch: 'master', url: 'https://github.com/bit-1BI23CS128/prog1.git'
             }
         }
 
